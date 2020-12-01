@@ -1,2 +1,2 @@
-Spaceship Default - 1
-SheetMetal        - 2
+* Spaceship Default     - 1
+* SheetMetal            - 2
